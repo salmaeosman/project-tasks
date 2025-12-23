@@ -1,0 +1,24 @@
+server:
+  port: 8080
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3306/project_tasks?createDatabaseIfNotExist=true&useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password:
+  jpa:
+    hibernate:
+      ddl-auto: update
+    properties:
+      hibernate:
+        format_sql: true
+    show-sql: false
+
+app:
+  jwt:
+   secret: N4wRk7@xC!mQpZV9Y#E5T6L2D3FJ8AHSB
+   expirationMinutes: 86400000
+
+
+cors:
+  allowedOrigins: "http://localhost:5173"
