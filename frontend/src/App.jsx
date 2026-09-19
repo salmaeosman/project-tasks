@@ -1,5 +1,6 @@
 import React, { useEffect, useMemo } from "react";
 import { Routes, Route, Navigate, Link, useNavigate, useLocation } from "react-router-dom";
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import LoginPage from "./pages/LoginPage.jsx";
 import ProjectsPage from "./pages/ProjectsPage.jsx";
 import ProjectDetailPage from "./pages/ProjectDetailPage.jsx";
@@ -354,6 +355,7 @@ export default function App() {
         />
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>
+      <SpeedInsights />
     </Shell>
   );
 }
